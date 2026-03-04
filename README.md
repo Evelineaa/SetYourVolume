@@ -6,9 +6,9 @@ Two ways to make chaos:
 1. Click once "Add volume" and try to click ++ volume icon for +1% of volume per clicked ++ volume icon.
 2. Click multiply times "Add Volume" button and try to find the ++ volume for +1% of  volume.
 
-Volume icon X: You will lose all your volume
-Volume icon --: You will lose -10% of your volume
-Volume icon ++: You will get +1% volume
+Volume icon X: You will lose all your volume,
+Volume icon --: You will lose -10% of your volume,
+Volume icon ++: You will get +1% volume,
 
 ## Features
 
