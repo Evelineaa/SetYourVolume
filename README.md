@@ -12,10 +12,9 @@ Volume icon ++: You will get +1% volume,
 
 ## Features
 
-- **Volume Counter**: Click the button to increase the volume percentage.
-- **Random Images**: Each click spawns a random image in a random position on the screen.
-- **Timed Disappearance**: Spawned images automatically disappear after 2 seconds.
+- **Volume Counter**: Click the button to start to increase the volume percentage.
+- **Random Images**: Each click spawns a volume icon in a random position on the screen.
+- **Timed Disappearance**: Spawned images automatically disappear after 1 seconds.
 - **React-based**: Built entirely with React and CSS for styling.
-- **Responsive Design**: Images spawn relative to the viewport and work across different screen sizes.
 
 Have fun!
