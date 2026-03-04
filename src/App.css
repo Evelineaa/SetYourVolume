@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+}
+
+.alignButton {
+  position: fixed;
+  bottom: 100px;
+  right: 43%;
+}
+
+.appContainer {
+  position: relative;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+.spawnedVolumeImage {
+  position: absolute;
+  width: 50px;
+}
